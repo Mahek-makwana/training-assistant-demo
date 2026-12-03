@@ -1,0 +1,2 @@
+SAMPLE DOCUMENT - Client data protection
+Client files must only be stored in the secure document system and never sent through personal email or personal messaging apps. Before using any AI tool with client data, the employee must ask the information systems team for approval. Personal data must be handled according to GDPR. Any suspected data leak must be reported to the information systems team on the same day.

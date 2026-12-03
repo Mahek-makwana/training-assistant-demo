@@ -1,0 +1,2 @@
+SAMPLE DOCUMENT - Expense claims
+Business expenses are claimed in the expense tool within thirty days. The employee attaches the receipt. Train travel is reimbursed in second class. The manager validates the claim and accounting pays it with the next salary.

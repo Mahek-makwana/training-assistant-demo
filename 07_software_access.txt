@@ -1,0 +1,2 @@
+SAMPLE DOCUMENT - Software access
+Access to accounting and business software is requested through the helpdesk form. The manager must approve the request. Access is usually created within two working days. Passwords must never be shared, and the multi-factor authentication app must be set up on the first day.

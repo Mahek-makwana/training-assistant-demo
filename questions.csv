@@ -1,0 +1,21 @@
+question,expected_source
+How do I request a training?,02_training_request.txt
+How many weeks before must I send a training request?,02_training_request.txt
+Can I work from home?,03_remote_work.txt
+How many days of remote work are allowed per week?,03_remote_work.txt
+Can I type client names into a public AI tool?,05_ai_tools.txt
+Do I need to check text written by an AI assistant?,05_ai_tools.txt
+Where do I store client files?,04_data_protection.txt
+What do I do if I think data was leaked?,04_data_protection.txt
+How do I claim a business expense?,06_expenses.txt
+Which train class is reimbursed?,06_expenses.txt
+How do I get access to accounting software?,07_software_access.txt
+How long does it take to get software access?,07_software_access.txt
+How far in advance must I ask for leave?,08_leave.txt
+What happens on my first day?,01_onboarding.txt
+Who can help me during my first months?,01_onboarding.txt
+What is the salary of the director?,NONE
+Who won the football match yesterday?,NONE
+Can I bring my dog to the office?,NONE
+What is the price of an accounting service for a farm?,NONE
+Which car should I buy?,NONE
